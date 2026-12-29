@@ -1,0 +1,13 @@
+matplotlib
+numpy
+opencv-python
+pandas
+Pillow
+pydicom
+scikit-image
+scipy
+seaborn
+SimpleITK
+torch
+torchvision
+tqdm

@@ -1,0 +1,17 @@
+# Course and patient data stay out of the repo
+data/
+*.dcm
+*.mhd
+*.raw
+*.nii
+*.nii.gz
+*.npy
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv
